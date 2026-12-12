@@ -7,5 +7,6 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const LINE =
   "Sorry, I dropped you: 43 devices, your neighbour's microwave, and a firmware update all blinked at once, and I chose peace over your video call.";
 
+// Gate checked locally with ./test.sh: 144 of 200 characters.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");
